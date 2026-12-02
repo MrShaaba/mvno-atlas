@@ -2,7 +2,7 @@
 
 Checked on 2 December 2026. This records prototype checks, not commercial readiness or validation of the assumed economics.
 
-- Seven Node tests pass: snapshot integrity and map joins, missing versus zero values, independent funnel arithmetic, SIM subscriptions versus unique users, invalid assumptions, negative contribution, mixed observation years and rounding.
+- Eight Node tests pass: snapshot integrity and map joins, yearly series bounds and gaps, missing versus zero values, independent funnel arithmetic, SIM subscriptions versus unique users, invalid assumptions, negative contribution, mixed observation years and rounding.
 - Ten browser scenarios pass: globe rendering, day/night imagery, rotation and pause, country selection, heatmap layers, scenario updates, JSON export, saved assumptions, mobile width and absence of remote runtime requests.
 - Desktop globe screenshots were inspected. Mobile width was checked at 390 pixels; device hardware and touch interactions have not been tested on a physical phone.
 - The local HTTP server responds successfully on port 4322 and binds to loopback.

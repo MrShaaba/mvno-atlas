@@ -12,5 +12,15 @@ test('snapshot excludes aggregates and preserves missing values and units',()=>{
 test('every map join resolves or explicitly remains unknown, with source provenance',()=>{
  const codes=new Set(data.countries.map(c=>c.iso3));for(const feature of boundaries.features)assert(feature.properties.iso3===null||codes.has(feature.properties.iso3));
  assert(boundaries.features.some(f=>f.properties.iso3===null));
- for(const source of data.sources){assert(source.url.startsWith('https://'));assert.match(source.sha256,/^[a-f0-9]{64}$/);}
+ for(const source of data.sources){assert(source.url.startsWith('https://'));assert.match(source.sha256,/^sha256-[A-Za-z0-9+/]{43}=$/);}
+});
+test('yearly series run 2016 to 2025 and end at the latest observation',()=>{
+ for(const c of data.countries)for(const [key,m] of Object.entries(c.metrics)){
+  const years=Object.keys(m.series).map(Number);
+  if(m.value===null){assert.equal(years.length,0,`${c.iso3} ${key}`);continue;}
+  assert(years.every(y=>y>=2016&&y<=2025),`${c.iso3} ${key}`);assert.equal(Math.max(...years),m.year);assert.equal(m.series[m.year],m.value);
+  for(const v of Object.values(m.series)){assert(Number.isFinite(v)&&v>=0);if(key==='population')assert(Number.isInteger(v));}
+ }
+ assert(data.countries.some(c=>Object.keys(c.metrics.internet.series).length===10),'Some economies have every year');
+ assert(data.countries.some(c=>c.metrics.internet.value!==null&&Object.keys(c.metrics.internet.series).length<10),'Gaps stay gaps');
 });

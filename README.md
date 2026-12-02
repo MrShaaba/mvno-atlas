@@ -15,7 +15,7 @@ Open http://localhost:4322. The server binds to loopback. No Cesium ion token, G
 
 ## Data and interpretation
 
-The snapshot contains 217 World Bank economies, excluding aggregates. Internet-use observations are present for 207; mobile subscriptions for 210; population for 217. Each metric uses its latest non-null observation within 2016–2025 and carries its own year. The snapshot was retrieved on 2 December 2026. Latest observation years can differ between countries and indicators; the map is not a synchronized real-time feed.
+The snapshot contains 217 World Bank economies, excluding aggregates. Internet-use observations are present for 207; mobile subscriptions for 210; population for 217. Each metric keeps its yearly series for 2016–2025, with gaps left as gaps, and the map uses its latest non-null observation, which carries its own year. The snapshot was retrieved on 2 December 2026. Latest observation years can differ between countries and indicators; the map is not a synchronized real-time feed.
 
 - **Internet use:** individuals using the internet, percentage of population. This includes access through different devices; it is not mobile internet coverage.
 - **Mobile teledensity:** mobile cellular subscriptions per 100 people. Multiple SIMs mean values may exceed 100. This is not a count of distinct customers.
@@ -52,6 +52,6 @@ python3 scripts/refresh-data.py
 npm test
 ```
 
-Refresh downloads official World Bank API data and Natural Earth boundaries, records source URLs and SHA-256 hashes, and replaces the local snapshot only after all downloads parse successfully. It does not silently fill gaps. Browser validation instructions and observed results are in `VALIDATION.md`.
+Refresh downloads official World Bank API data and Natural Earth boundaries, records source URLs and SHA-256 hashes (base64, `sha256-` prefix), and replaces the local snapshot only after all downloads parse successfully. It does not silently fill gaps. Browser validation instructions and observed results are in `VALIDATION.md`.
 
 See [SOURCES.md](SOURCES.md) for data/imagery attribution and platform choices. This is AI-assisted personal development; no project-program approval is asserted.
