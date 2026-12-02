@@ -1,6 +1,6 @@
 # MVNO Atlas
 
-A separate local telecom market-intelligence prototype, informed by the user's telecom venture research. It combines a rotating CesiumJS globe, attributable country-level statistics and explicitly hypothetical MVNO economics. The original telecom venture and PwC research folders remain untouched.
+A local telecom market-intelligence prototype. It combines a rotating CesiumJS globe, attributable country-level statistics and explicitly hypothetical MVNO economics.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ The snapshot contains 217 World Bank economies, excluding aggregates. Internet-u
 
 Natural Earth 1:110m boundaries contain 177 features, 169 matched to World Bank economy codes. Small economies can be searchable without a visible polygon. Unmatched territories and missing statistics stay unknown. These generalized boundaries are for visualization, not legal or licensing decisions. No artificial local heat grid is interpolated from national data.
 
-The NASA Black Marble **2016** night texture is a visual basemap, not current imagery or a proxy for telecom demand. The supplied AVIF was viewed as a visual reference and is not redistributed.
+The NASA Black Marble **2016** night texture is a visual basemap, not current imagery or a proxy for telecom demand. The AVIF reference image is not redistributed.
 
 ## Scenario equations
 
@@ -43,7 +43,7 @@ Default assumptions are illustrative USD inputs, not benchmarks: target segment 
 
 This funnel omits churn, acquisition cost, financing, capex, licensing, tax and the timing of subscriber growth. It does not prove wholesale access, affordability, coverage, distribution access or demand. Internet users include people outside any plausible customer segment. A negative contribution is preserved; break-even is unavailable where unit contribution is not positive. Missing population or internet data produces no estimate.
 
-The older telecom venture model contains a richer corridor-specific monthly scenario structure. Its approximate inputs and conclusions have not been adopted as verified global facts here. Actual operator performance, network speed/latency, affordability, host-access evidence and corridor economics remain future layers.
+Actual operator performance, network speed/latency, affordability, host-access evidence and corridor economics remain future layers.
 
 ## Refresh and verify
 

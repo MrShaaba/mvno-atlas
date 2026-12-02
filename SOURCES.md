@@ -7,7 +7,7 @@
 - [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles): an integration route for Google imagery in a compatible renderer such as CesiumJS. Direct Google use requires billing setup, API enablement, a key and attribution. No Google service is enabled in this prototype.
 - [Cesium Google 3D Tiles guide](https://cesium.com/learn/cesiumjs-learn/cesiumjs-photorealistic-3d-tiles/): describes the supported Cesium integration. This is the path toward a Google-Earth-like detailed visual experience, not a guarantee of identical Google Earth UI or worldwide street-level coverage.
 
-The supplied Google Earth viewer and Cesium Story URLs were attempted with the research browser, but that tool could not render them. Their scenes were not inspected. The user's local AVIF reference was inspected and informed the space/night-Earth direction.
+A local AVIF reference image informed the space/night-Earth direction.
 
 Local prototype cost: no cloud service is provisioned and no metered map API is called. Hosting, premium imagery, commercial data and operational support are outside this estimate.
 
